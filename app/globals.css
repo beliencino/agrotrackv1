@@ -1,0 +1,138 @@
+/* Importar la fuente Inter */
+:root {
+  --primary: #2f855a;
+  --secondary: #68d391;
+  --accent: #8b4513;
+  --background: #f7fafc;
+  --card-bg: #ffffff;
+  --text: #1a202c;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Variables globales para colores y sombras */
+:root {
+  --primary: #2f855a; /* Verde oscuro para Agrotrack */
+  --secondary: #68d391; /* Verde claro para acentos */
+  --accent: #8b4513; /* Marrón terroso para botones */
+  --background: #f7fafc; /* Fondo gris claro */
+  --card-bg: #ffffff; /* Blanco para tarjetas */
+  --text: #1a202c; /* Texto oscuro para legibilidad */
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Estilos base */
+html {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background-color: var(--background);
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+button, a {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Clases reutilizables */
+.card {
+  background-color: var(--card-bg);
+  border-radius: 0.75rem; /* Equivalente a rounded-xl */
+  box-shadow: var(--shadow);
+  padding: 1.5rem; /* Equivalente a p-6 */
+}
+
+.card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* hover:shadow-xl */
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  padding: 0.75rem 1.5rem; /* Equivalente a px-6 py-3 */
+  border-radius: 0.5rem; /* Equivalente a rounded-lg */
+  font-weight: 500; /* Equivalente a font-medium */
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary); /* hover:bg-[var(--secondary)] */
+}
+
+.btn-primary:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--secondary), 0 0 0 4px rgba(104, 211, 145, 0.5); /* focus:ring-2 focus:ring-[var(--secondary)] focus:ring-opacity-50 */
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: var(--accent);
+  color: white;
+  padding: 0.75rem 1.5rem; /* Equivalente a px-6 py-3 */
+  border-radius: 0.5rem; /* Equivalente a rounded-lg */
+  font-weight: 500; /* Equivalente a font-medium */
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(139, 69, 19, 0.8); /* hover:bg-opacity-80 */
+}
+
+.btn-secondary:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent), 0 0 0 4px rgba(139, 69, 19, 0.5); /* focus:ring-2 focus:ring-[var(--accent)] focus:ring-opacity-50 */
+}
+
+.btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem; /* Equivalente a p-3 */
+  border: 1px solid #d1d5db; /* Equivalente a border-gray-300 */
+  border-radius: 0.5rem; /* Equivalente a rounded-lg */
+  transition: all 0.2s ease-in-out;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary); /* focus:ring-[var(--primary)] focus:border-[var(--primary)] */
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem; /* Equivalente a text-sm */
+  font-weight: 500; /* Equivalente a font-medium */
+  color: var(--text);
+  margin-bottom: 0.5rem; /* Equivalente a mb-2 */
+}
+
+.hero {
+  background-color: var(--primary);
+  color: white;
+  border-radius: 0.75rem; /* Equivalente a rounded-xl */
+  padding: 2rem; /* Equivalente a p-8 */
+  margin-bottom: 2rem; /* Equivalente a mb-8 */
+}
+
+.weather-card {
+  background-color: rgba(104, 211, 145, 0.1); /* bg-[var(--secondary)]/10 */
+  border: 1px solid rgba(104, 211, 145, 0.2); /* border-[var(--secondary)]/20 */
+  border-radius: 0.75rem; /* Equivalente a rounded-xl */
+  box-shadow: var(--shadow);
+  padding: 1.5rem; /* Equivalente a p-6 */
+}
+
+.weather-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* hover:shadow-xl */
+}

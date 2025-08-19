@@ -1,0 +1,264 @@
+/* planta-detail.css - Custom styles for the Planta Detail page */
+
+/* Main container for the page */
+.planta-detail-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  min-height: calc(100vh - 4rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  transition: none;
+}
+/* Hero section styling */
+.hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  color: white;
+  border-radius: 1rem;
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+}
+
+/* Plant detail card */
+.planta-card {
+  background-color: var(--card-bg);
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.planta-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.image-container {
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto 1.5rem;
+}
+
+.image-container img {
+  border-radius: 0.75rem;
+}
+
+.custom-size {
+  width: 80%;   /* Cambia aquí el ancho */
+  height: 100%;  /* Cambia aquí el alto */
+}
+
+
+/* Main content grid (image and info) */
+.planta-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-section p {
+  font-size: 1.125rem;
+  color: var(--text);
+}
+
+.info-section strong {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Climate data card */
+.climate-card {
+  background-color: rgba(104, 211, 145, 0.1); /* --secondary with opacity */
+  border: 1px solid rgba(104, 211, 145, 0.2);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.climate-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.climate-card p {
+  font-size: 1.125rem;
+  color: var(--text);
+}
+
+.climate-card p strong {
+  font-weight: 600;
+}
+
+/* No climate data message */
+.no-climate-data {
+  color: #f56565;
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+/* Button group */
+.button-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+/* Button styling */
+.back-button, .add-plant-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-button {
+  background-color: var(--primary);
+  color: white;
+}
+
+.back-button:hover {
+  background-color: var(--secondary);
+  transform: scale(1.02);
+}
+
+.back-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(104, 211, 145, 0.5);
+}
+
+.add-plant-button {
+  background-color: var(--accent);
+  color: white;
+}
+
+.add-plant-button:hover {
+  background-color: rgba(139, 69, 19, 0.8);
+  transform: scale(1.02);
+}
+
+.add-plant-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.5);
+}
+
+/* Loading spinner */
+.loading-spinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.loading-spinner div {
+  width: 3rem;
+  height: 3rem;
+  border: 4px solid var(--primary);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Error and not found messages */
+.error-message, .not-found-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.error-message .card, .not-found-message .card {
+  background-color: var(--card-bg);
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  text-align: center;
+}
+
+.error-message .card {
+  color: #f56565;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .planta-content {
+    grid-template-columns: 1fr; /* Apila en pantallas medianas */
+  }
+
+  .info-grid {
+    order: 2; /* Mueve la información después de la imagen en pantallas pequeñas */
+  }
+}
+
+@media (max-width: 640px) {
+  .planta-detail-container {
+    padding: 1rem;
+  }
+
+  .hero {
+    padding: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .planta-card {
+    padding: 1.5rem;
+  }
+
+  .image-container img {
+    height: 20rem; /* Ajuste para móviles */
+  }
+
+  .button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+}
